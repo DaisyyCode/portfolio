@@ -1,11 +1,13 @@
 <!DOCTYPE html>
 <html lang="de">
+
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Ahmad Jafari - Portfolio</title>
   <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
 
   <!-- Navigation oben -->
@@ -68,7 +70,7 @@
         </div>
         <div class="karte">
           <h3>Backend &amp; Datenbanken</h3>
-          <p>PHP, MySQL, MongoDB, Java</p>
+          <p>PHP, Node.js, MySQL, MongoDB, Java</p>
         </div>
         <div class="karte">
           <h3>Tools</h3>
@@ -79,42 +81,38 @@
   </section>
 
   <!-- Projekte -->
-  <!-- Tipp: Ersetze "#" durch den echten Link zu deinem Projekt -->
+  <!-- Jedes Projekt ist eine "karte". Zum Hinzufügen: einen Block kopieren und ändern. -->
   <section id="projekte" class="bereich">
     <div class="container">
       <h2>Projekte</h2>
       <div class="karten">
 
         <div class="karte projekt">
-          <div class="projekt-bild blau">HazaraSwiss</div>
-          <h3>HazaraSwiss Festival</h3>
-          <p>Eine Website für ein Kulturfestival mit fünf Seiten.</p>
-          <p class="technik">HTML · CSS · JavaScript</p>
-          <a href="#">Projekt ansehen</a>
+          <img src="images/tictactoe.png" alt="Tic-Tac-Toe Spiel" class="projekt-foto">
+          <h3>Tic-Tac-Toe Online</h3>
+          <p>Gruppenprojekt (Modul 306): ein Online-Spiel mit Login, Multiplayer in Echtzeit,
+            Bot-Gegner und Spielverlauf.</p>
+          <p class="technik">JavaScript · Node.js · Express · Socket.IO · MongoDB</p>
+          <a href="https://github.com/DaisyyCode/Modul_306_A_Groupe_Planwerk" target="_blank">Code auf GitHub
+            ansehen</a>
         </div>
 
         <div class="karte projekt">
-          <div class="projekt-bild gruen">BiblioHub</div>
-          <h3>BiblioHub</h3>
-          <p>Eine Bibliotheks-App mit einer NoSQL-Datenbank.</p>
-          <p class="technik">MongoDB · Docker</p>
-          <a href="#">Projekt ansehen</a>
-        </div>
-
-        <div class="karte projekt">
-          <div class="projekt-bild lila">Shop API</div>
+          <img src="images/shop-api.png" alt="Shop REST API Dokumentation" class="projekt-foto">
           <h3>Shop REST API</h3>
-          <p>Eine Schnittstelle für einen Online-Shop.</p>
-          <p class="technik">PHP · MySQL</p>
-          <a href="#">Projekt ansehen</a>
+          <p>Schulprojekt (üK 295): eine REST API für einen Online-Shop in reinem PHP –
+            Produkte, Kategorien, Login mit JWT und Swagger-Dokumentation.</p>
+          <p class="technik">PHP · MySQL / MariaDB · REST · JWT</p>
+          <a href="https://github.com/DaisyyCode/UK295" target="_blank">Code auf GitHub ansehen</a>
         </div>
 
         <div class="karte projekt">
-          <div class="projekt-bild orange">MultiCard</div>
-          <h3>MultiCard</h3>
-          <p>Eine Lernkarten-App mit Bildern und Tönen.</p>
-          <p class="technik">Java · JUnit</p>
-          <a href="#">Projekt ansehen</a>
+          <img src="images/portfolio.png" alt="Portfolio-Website" class="projekt-foto">
+          <h3>Portfolio-Website</h3>
+          <p>Diese Website: meine persönliche Portfolio-Seite, responsive für Handy und Computer.</p>
+          <p class="technik">HTML · CSS · JavaScript · Netlify</p>
+          <!-- Prüfe, ob dein Repository wirklich "portfolio" heisst -->
+          <a href="https://github.com/DaisyyCode/portfolio" target="_blank">Code auf GitHub ansehen</a>
         </div>
 
       </div>
@@ -144,7 +142,7 @@
       <a href="mailto:ahmad.hazara@gmx.ch" class="button button-weiss">ahmad.hazara@gmx.ch</a>
       <p class="links">
         <a href="https://www.linkedin.com/in/ahmad-jafari-058905170/" target="_blank">LinkedIn</a> ·
-        <a href="https://github.com/glueCod/" target="_blank">GitHub</a> ·
+        <a href="https://github.com/DaisyyCode" target="_blank">GitHub</a> ·
         <a href="https://gitlab.com/ahmad2020jafari" target="_blank">GitLab</a>
       </p>
     </div>
@@ -156,4 +154,5 @@
 
   <script src="script.js"></script>
 </body>
+
 </html>
