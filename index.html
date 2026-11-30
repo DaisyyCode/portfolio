@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ahmad Jafari - Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Navigation oben -->
+  <header class="header">
+    <div class="container header-inhalt">
+      <a href="#start" class="logo">AJ</a>
+      <button id="menu-button" class="menu-button">☰</button>
+      <nav id="menu" class="menu">
+        <a href="#ueber-mich">Über mich</a>
+        <a href="#skills">Skills</a>
+        <a href="#projekte">Projekte</a>
+        <a href="#werdegang">Werdegang</a>
+        <a href="#kontakt">Kontakt</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Startbereich -->
+  <section id="start" class="start">
+    <div class="container start-inhalt">
+      <div class="start-text">
+        <p class="klein-blau">Hallo, ich bin</p>
+        <h1>Ahmad Jafari</h1>
+        <p class="untertitel">Informatik-Student an der CSBE in Bern</p>
+        <p>
+          Ich lerne Webentwicklung und baue Webseiten mit HTML, CSS und JavaScript.
+          Ich bin zuverlässig, lerne gerne Neues und arbeite gerne im Team.
+        </p>
+        <a href="#projekte" class="button">Meine Projekte</a>
+        <a href="Ahmad_Jafari_Lebenslauf.pdf" class="button button-weiss" download>Lebenslauf (PDF)</a>
+      </div>
+      <img src="images/profil.jpg" alt="Foto von Ahmad Jafari" class="profilbild">
+    </div>
+  </section>
+
+  <!-- Über mich -->
+  <section id="ueber-mich" class="bereich">
+    <div class="container">
+      <h2>Über mich</h2>
+      <p>
+        Seit August 2025 besuche ich die Informatikschule CSBE in Bern.
+        Vorher habe ich den Programmierkurs bei Powercoders gemacht und zwei Praktika
+        bei der Divio AG und der Optor AG. Dort habe ich zum ersten Mal an echten Projekten gearbeitet.
+      </p>
+      <p>
+        Neben der Schule arbeite ich als Sicherheitschef bei der Eagle Security GmbH.
+        Ich spreche Deutsch, Englisch und Persisch.
+      </p>
+    </div>
+  </section>
+
+  <!-- Skills -->
+  <section id="skills" class="bereich grau">
+    <div class="container">
+      <h2>Skills</h2>
+      <div class="karten">
+        <div class="karte">
+          <h3>Frontend</h3>
+          <p>HTML, CSS, JavaScript, React</p>
+        </div>
+        <div class="karte">
+          <h3>Backend &amp; Datenbanken</h3>
+          <p>PHP, MySQL, MongoDB, Java</p>
+        </div>
+        <div class="karte">
+          <h3>Tools</h3>
+          <p>Git, GitHub, Docker, VS Code</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projekte -->
+  <!-- Tipp: Ersetze "#" durch den echten Link zu deinem Projekt -->
+  <section id="projekte" class="bereich">
+    <div class="container">
+      <h2>Projekte</h2>
+      <div class="karten">
+
+        <div class="karte projekt">
+          <div class="projekt-bild blau">HazaraSwiss</div>
+          <h3>HazaraSwiss Festival</h3>
+          <p>Eine Website für ein Kulturfestival mit fünf Seiten.</p>
+          <p class="technik">HTML · CSS · JavaScript</p>
+          <a href="#">Projekt ansehen</a>
+        </div>
+
+        <div class="karte projekt">
+          <div class="projekt-bild gruen">BiblioHub</div>
+          <h3>BiblioHub</h3>
+          <p>Eine Bibliotheks-App mit einer NoSQL-Datenbank.</p>
+          <p class="technik">MongoDB · Docker</p>
+          <a href="#">Projekt ansehen</a>
+        </div>
+
+        <div class="karte projekt">
+          <div class="projekt-bild lila">Shop API</div>
+          <h3>Shop REST API</h3>
+          <p>Eine Schnittstelle für einen Online-Shop.</p>
+          <p class="technik">PHP · MySQL</p>
+          <a href="#">Projekt ansehen</a>
+        </div>
+
+        <div class="karte projekt">
+          <div class="projekt-bild orange">MultiCard</div>
+          <h3>MultiCard</h3>
+          <p>Eine Lernkarten-App mit Bildern und Tönen.</p>
+          <p class="technik">Java · JUnit</p>
+          <a href="#">Projekt ansehen</a>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Werdegang -->
+  <section id="werdegang" class="bereich grau">
+    <div class="container">
+      <h2>Werdegang</h2>
+      <ul class="liste">
+        <li><strong>08.2025 – heute</strong> Informatikschule, CSBE Bern</li>
+        <li><strong>03.2025 – heute</strong> Sicherheitswärter / Sicherheitschef, Eagle Security GmbH</li>
+        <li><strong>12.2023 – 08.2024</strong> Sicherheitsmitarbeiter, VüCH AG Bern</li>
+        <li><strong>01.2020 – 07.2020</strong> Praktikum Applikationsentwicklung, Divio AG Zürich</li>
+        <li><strong>04.2019 – 05.2019</strong> Praktikum Applikationsentwicklung, Optor AG Bern</li>
+        <li><strong>11.2018 – 03.2019</strong> Powercoders Programmierkurs, Basel</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- Kontakt -->
+  <section id="kontakt" class="bereich kontakt">
+    <div class="container">
+      <h2>Kontakt</h2>
+      <p>Schreib mir gerne eine E-Mail:</p>
+      <a href="mailto:ahmad.hazara@gmx.ch" class="button button-weiss">ahmad.hazara@gmx.ch</a>
+      <p class="links">
+        <a href="https://www.linkedin.com/in/ahmad-jafari-058905170/" target="_blank">LinkedIn</a> ·
+        <a href="https://github.com/glueCod/" target="_blank">GitHub</a> ·
+        <a href="https://gitlab.com/ahmad2020jafari" target="_blank">GitLab</a>
+      </p>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <p>© 2026 Ahmad Jafari</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
