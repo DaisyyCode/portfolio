@@ -162,8 +162,18 @@ p {
   min-width: 250px;
 }
 
+/* Alle Projekt-Karten gleich gross */
 .projekt {
-  flex-basis: 30%;
+  flex: 1;
+  /* alle Karten gleich breit */
+  display: flex;
+  flex-direction: column;
+  /* Inhalt untereinander */
+}
+
+/* Die Beschreibung nimmt den freien Platz ein */
+.projekt-text {
+  flex-grow: 1;
 }
 
 /* Screenshot vom Projekt */
@@ -175,6 +185,12 @@ p {
   border-radius: 8px;
   border: 1px solid #dddddd;
   margin-bottom: 15px;
+}
+
+/* Technik und Link sind immer unten in der Karte */
+.projekt .technik {
+  border-top: 1px solid #eeeeee;
+  padding-top: 12px;
 }
 
 .projekt a {
